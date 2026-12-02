@@ -10,9 +10,10 @@ requires-python = ">=3.10"
 
 [project.scripts]
 duty-tape = "duty_tape.cli:main"
+archive-center = "archive_center.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["duty_tape*"]
+include = ["duty_tape*", "archive_center*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
